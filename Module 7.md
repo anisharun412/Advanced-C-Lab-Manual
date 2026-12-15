@@ -15,18 +15,41 @@ Else
 6.	Return 0
  
 Program:
+```c
+#include <stdio.h>
+#include <string.h>
 
-//type your code here
+struct Person {
+    char name[50];
+    int age;
+};
+
+int main() {
+    struct Person p;
+    scanf("%d", &p.age);
+    scanf("%s", p.name);
+    printf("Age:%d\n", p.age);
+    printf("Name:%svaccine:%d\n",p.name,p.age);
+    
+   
+    if(p.age>6)
+    printf("eligibility:yes");
+    else
+    printf("eligibility:no");
+    return 0;
+}
+```
 
 
 Output:
 
-//paste your output here
+<img width="608" height="373" alt="493265264-0b7c9f2b-b05a-4d03-9500-73c88c259875" src="https://github.com/user-attachments/assets/10e8cbdb-9571-45e8-890b-e98332f635af" />
+
 
 
 Result:
-Thus, the program is verified successfully. 
 
+Thus, the program is verified successfully. 
 
 
 EXP NO:2 C PROGRAM FOR PASSING STRUCTURES AS FUNCTION ARGUMENTS AND RETURNING A STRUCTURE FROM A FUNCTION
@@ -44,20 +67,27 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+#include<stdio.h>
+struct add
+{
+    int a,b;
+} n;
 
-
-
+int main()
+{
+    scanf("%d%d",&n.a,&n.b);
+    printf("%d",n.a+n.b);
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
+<img width="353" height="314" alt="493265582-afd76caa-59cc-4639-89d4-fe61b658483f" src="https://github.com/user-attachments/assets/7a2aa576-b147-4c4c-8427-1943e6bb114a" />
 
 
 Result:
+
 Thus, the program is verified successfully
 
 
@@ -86,27 +116,28 @@ Use scanf to input the file name into the name array.
  
 Program:
 
-//type your code here
-
-
+```c
+#include <stdio.h>
+int main()
+{
+    FILE *fp;
+    char a[20];
+    scanf("%s",a);
+    printf("%s File Created Successfully\n",a);
+    fp = fopen("a","w");
+    printf("%s File Opened\n",a);
+    fclose(fp);
+    printf("%s File Closed\n",a);
+}
+```
 
 
 Output:
 
-
-//paste your output here
-
-
-
-
-
-
-
-
-
-
+<img width="989" height="469" alt="493265770-7b6fd943-84fb-42e6-a7e2-d342eba4d116" src="https://github.com/user-attachments/assets/9f55d886-ddcb-4392-bbb5-6f093a063231" />
 
 Result:
+
 Thus, the program is verified successfully
  
 
@@ -133,22 +164,37 @@ Use scanf to input the file name into the name array and the number of strings i
  
 Program:
 
-//type your code here
+```c
+#include <stdio.h>
+int main()
+{
+    FILE *fp;
 
+    char name[30] , b[30];
+    int a;
 
+    scanf("%s",name);
+    scanf("%d",&a);
 
+    fp = fopen("name" , "w");
+    printf("%s Opened\n",name);
+
+    for(int i=0 ; i<a ; i++)
+    {
+        scanf("%s",b);
+        fputs(b,fp);
+    }
+    printf("Data added Successfully\n");
+}
+```
 
 Output:
 
-
-//paste your output here
-
-
-
-
+<img width="707" height="443" alt="493265949-e95be652-7f92-40ea-8e93-46044ea42d2d" src="https://github.com/user-attachments/assets/bcd2e112-8a5f-447b-a7cb-32fd028cc438" />
 
 
 Result:
+
 Thus, the program is verified successfully
 
 
@@ -186,20 +232,29 @@ Algorithm:
 13.End the program by returning 0.
 
 Program:
+```c
+#include<stdio.h>
 
-//type your code here
+struct std{
+    char name[20];
+    int roll;
+    float per;
+} acc;
 
-
+int main(){
+    scanf("%d",&acc.roll);
+    scanf("%s",acc.name);
+    scanf("%f",&acc.per);
+    printf("Rollno is: %d\n",acc.roll);
+    printf("Name is: %s\n",acc.name);
+    printf("Percentage is: %.2f",acc.per);
+}
+```
 
 
 Output:
 
-
-//paste your output here
-
-
-
-
+<img width="576" height="279" alt="493266069-55a90873-74bd-4793-933a-6fd7c5481876" src="https://github.com/user-attachments/assets/f5ffd143-aca0-4dd1-9c67-537e1faebeef" />
 
 
 Result:
