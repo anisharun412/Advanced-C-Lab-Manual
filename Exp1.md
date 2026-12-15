@@ -16,13 +16,37 @@ Else
  
 Program:
 
-// Type your code here
+```c
+#include <stdio.h>
+#include <string.h>
+
+struct Person {
+    char name[50];
+    int age;
+};
+
+int main() {
+    struct Person p;
+    scanf("%d", &p.age);
+    scanf("%s", p.name);
+    printf("Age:%d\n", p.age);
+    printf("Name:%svaccine:%d\n",p.name,p.age);
+    
+   
+    if(p.age>6)
+    printf("eligibility:yes");
+    else
+    printf("eligibility:no");
+    return 0;
+}
+```
 
 
 Output:
 
-// paste the output screenshot
+<img width="608" height="373" alt="493265264-0b7c9f2b-b05a-4d03-9500-73c88c259875" src="https://github.com/user-attachments/assets/57225f74-6ffd-41a2-a433-d06b30dd3638" />
 
 
 Result:
+
 Thus, the program is verified successfully.
