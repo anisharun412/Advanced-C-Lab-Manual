@@ -1,6 +1,7 @@
 
 
 EXP NO 26: C PROGRAM TO DISPLAY STACK ELEMENTS USING LINKED LIST.
+
 Aim:
 To write a C program to display stack elements using linked list.
 
@@ -15,11 +16,26 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+struct Node   
+{  
+float data;  
+struct Node *next;  
+}*head;  
+void display()  
+{ 
+    struct Node *current=head;
+    while(current!=NULL)
+    {
+        printf("%.2f\n",current->data);
+        current=current->next;
+    }
+}
+```
 
 Output:
 
-//paste your output here
+<img width="424" height="469" alt="493274219-e2455ce6-7000-40ff-b8dc-4463a05dd5ae" src="https://github.com/user-attachments/assets/97d4b163-8ff3-413b-98dc-3a3b2affab30" />
 
 
 Result:
@@ -27,8 +43,8 @@ Thus, the program to display stack elements using linked list is verified succes
 
 
 
-EXP.NO 27: C PROGRAM TO POP AN ELEMENT FROM THE GIVEN STACK USING 
-LINKED LIST.
+EXP.NO 27: C PROGRAM TO POP AN ELEMENT FROM THE GIVEN STACK USING LINKED LIST.
+
 Aim:
 To write a C program to pop an element from the given stack using liked list.
 
@@ -40,12 +56,29 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+struct Node   
+{  
+float data;  
+struct Node *next;  
+}*head;
+
+void pop()  
+{ 
+    if(head!=0)
+    {
+        head=head->next;
+    }
+    else
+    {
+        printf("stack is empty");
+    }
+}
+```
 
 Output:
 
-//paste your output here
-
+<img width="1059" height="599" alt="493274366-1b03ec2c-ab4d-40d6-98ef-bddda0419d7f" src="https://github.com/user-attachments/assets/5f46900f-2643-4e3f-a091-d7cf7254fb31" />
 
 
 Result:
@@ -64,11 +97,36 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+struct Node
+{
+   int data;
+   struct Node *next;
+}*front=NULL,*rear=NULL;
+
+void display()
+{
+  struct Node *current=front;
+  if(current==NULL)
+  {
+      printf("queue is empty");
+  }
+  else
+  {
+    printf("queue elements:\n");
+    while(current!=NULL)
+    {
+      printf("%c\n",current->data);
+      current=current->next;
+    }
+  }
+}
+```
 
 Output:
 
-//paste your output here
+<img width="544" height="524" alt="493274500-8c94d797-49ff-4eea-ac55-31cc69b6c68e" src="https://github.com/user-attachments/assets/27be0e26-5b9d-41c0-978f-9997977c9d12" />
+
 
 Result:
 Thus, the program to display queue elements using linked list is verified successfully.
@@ -90,11 +148,35 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+struct Node
+{
+   int data;
+   struct Node *next;
+}*front=NULL,*rear=NULL;
+
+void enqueue(int data)
+{
+    struct Node *current = (struct Node*)malloc(sizeof(struct Node));
+    current->data = data;
+    current->next = NULL;
+
+    if (front == NULL)
+    {
+        front = rear = current;
+    }
+    else
+    {
+        rear->next = current;
+        rear = current;
+    }
+}
+```
 
 Output:
 
-//paste your output here
+<img width="542" height="518" alt="493274634-115f1ef8-40d7-404a-a7be-183642ce15de" src="https://github.com/user-attachments/assets/fec0e979-2a06-44bc-a066-a5923c4b9292" />
+
 
 Result:
 Thus, the program to insert elements in queue using linked list is verified successfully.
@@ -117,12 +199,29 @@ o	If the queue is not empty, return the data stored in the front node of the lin
 
 Program:
 
-//type your code here
+```c
+struct Node
+{
+   float data;
+   struct Node *next;
+}*front=NULL,*rear=NULL;
+
+void peek()
+{
+    if(front==NULL)
+    {
+        printf("queue is empty");
+    }
+    else
+    {
+        printf("%.2f",front->data);
+    }
+}
+```
 
 Output:
 
-//paste your output here
-
+<img width="433" height="546" alt="493274812-f8cf2f83-7b33-4f63-915f-d0ee5353213e" src="https://github.com/user-attachments/assets/cc6e8b4b-16e3-4522-9418-45b4ecdcd501" />
 
 
 Result:
