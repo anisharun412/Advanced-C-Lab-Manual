@@ -1,8 +1,11 @@
 EXP NO:16 C PROGRAM TO SEARCH A GIVEN ELEMENT IN THE GIVEN LINKED LIST.
+
 Aim:
+
 To write a C program to search a given element in the given linked list.
 
 Algorithm:
+
 1.	Define the structure for a node in a linked list.
 2.	Define the search function to find a specific character in the linked list.
 3.	Initialize the head of the linked list as needed.
@@ -10,22 +13,51 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+struct Node{
+    float data; 
+    struct Node *next;
+}*head;
+
+void search(float data)
+{
+    struct Node *current=head;
+    int count=1;
+    int flag=0;
+    while(current!=NULL)
+    {
+        if(current->data==data)
+        {
+            printf("item %.2f found at location %d",current->data,count);
+            flag++;
+        }
+        count++;
+        current=current->next;
+    }
+    if(flag==0)
+    {
+        printf("Item not found");
+    }
+}
+```
 
 Output:
 
-//paste your output here
+<img width="831" height="474" alt="493271349-ef38c963-1fec-47be-9f94-1594eb9f5352" src="https://github.com/user-attachments/assets/59704cb6-8de4-4527-8bdb-10ee3e3a6053" />
 
 
 
 Result:
+
 Thus, the program to search a given element in the given linked list is verified successfully.
 
 
  
 EXP NO:17  PROGRAM TO INSERT A NODE IN A LINKED LIST.
+
 Aim:
 To write a C program to insert a node in a linked list.
+
 Algorithm:
 1.	Define the structure for a node in a linked list
 2.	Define the insert function to insert a new node with character data at the end of the linked list.
@@ -34,19 +66,48 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+struct Node{
+    int data; 
+    struct Node *next;
+}*head;
+
+
+void insert(int data)
+{
+    struct Node *nnode;
+    nnode=(struct Node*)malloc(sizeof(struct Node));
+    nnode->data=data;
+    nnode->next=NULL;
+    
+    struct Node *current=head;
+    if(head==NULL)
+    {
+        head=nnode;
+        return;
+    }
+    while(current->next!=NULL)
+    {
+        current=current->next;
+    }
+    current->next=nnode;
+    
+}
+```
+
 
 Output:
 
-//paste your output here
-
+<img width="383" height="525" alt="493271518-d1b54640-fcee-4a2c-b824-995052a2673b" src="https://github.com/user-attachments/assets/d5586f9a-ffb5-40fa-9196-6df214a0b121" />
  
 Result:
+
 Thus, the program to insert a node in a linked list is verified successfully.
 
 
  
 EXP NO:18 C PROGRAM TO TRAVERSE A DOUBLY LINKED LIST
+
 Aim:
 To write a C program to traverse a doubly linked list.
 
@@ -58,11 +119,29 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+struct Node
+{
+    int data;
+    struct Node *prev;
+    struct Node *next;
+}*head;
+
+void display()
+{
+    struct Node *temp=head;
+    while(temp!=NULL)
+    {
+        printf("%d\n",temp->data);
+        temp=temp->next;
+    }
+}
+```
+
 
 Output:
 
-//paste your output here
+<img width="376" height="494" alt="493271724-e5cb2a41-c9ab-43e7-8d57-a18f739887ce" src="https://github.com/user-attachments/assets/4c343c74-77b0-4646-a030-506b52ef0b1f" />
 
 
 Result:
@@ -71,6 +150,7 @@ Thus, the program to traverse a doubly linked list is verified successfully.
 
 
 EXP NO:19 C PROGRAM TO INSERT AN ELEMENT IN DOUBLY LINKED LIST
+
 Aim:
 To write a C program to insert an element in doubly linked list
 
@@ -83,14 +163,45 @@ Algorithm:
  
 Program:
 
-//type your code here
+```c
+struct Node{
+    char data; 
+    struct Node *next;
+}*head;
+
+
+void insert(char data)
+{
+    struct Node *nnode;
+    nnode=(struct Node *)malloc(sizeof(struct Node));
+    nnode->data=data;
+    nnode->next=NULL;
+    
+    struct Node *current=head;
+    if(head==NULL)
+    {
+        head=nnode;
+    }
+    else
+    {
+        while(current->next!=NULL)
+        {
+            current=current->next;
+        }
+        current->next=nnode;
+    }
+    
+    
+}
+```
+
 
 Output:
 
-//paste your output here
-
+<img width="399" height="467" alt="493271789-a67671ea-5a2d-4b62-9383-482554f8d6d4" src="https://github.com/user-attachments/assets/547202ca-c645-4056-8d4a-0318a4b2803c" />
 
 Result:
+
 Thus, the program to insert an element in doubly linked list is verified successfully.
 
 
@@ -125,17 +236,34 @@ o	If the element is not found in any node, print a message indicating the elemen
 
 Program:
 
-//type your code here
+```c
+struct Node{
+    int data; 
+    struct Node *prev;
+    struct Node *next;
+}*head;
+void delete()
+{
+    if(head!=0)
+    {
+        printf("node deleted\n");
+        head=head->next;
+    }
+    else
+    {
+        printf("UNDERFLOW\n");
+    }
+}
+```
+
 
 Output:
 
-//paste your output here
-
-
-
+<img width="481" height="677" alt="493272017-12b33336-b4e5-4276-bd2c-794e43f92ab9" src="https://github.com/user-attachments/assets/5b546866-7cff-4229-9ec5-f0ce5849d5eb" />
 
 
 Result:
+
 Thus, the function that deletes a given element from a linked list is verified successfully.
 
 
